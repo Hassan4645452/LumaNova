@@ -1,0 +1,7 @@
+// Console log to check JS is working
+console.log("Reportry Website Loaded Successfully");
+
+// Example interactive feature: Button click
+function showMessage() {
+  alert("This is a sample report message!");
+}
